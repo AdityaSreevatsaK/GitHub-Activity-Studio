@@ -2,13 +2,15 @@
 
 Five original, independently developed GitHub activity visualisations. Explore them, compare the results, then select one for a personal GitHub profile or develop a reusable open-source tool.
 
-**Status:** concept exploration. No design is selected, released, or installed on a GitHub profile.
+**Status:** concept exploration and historical design index. No profile installation is claimed.
+
+**Historical Agent Swarm exploration:** Signal Bloom was selected on 9 December 2026 and is now maintained in [GitHub Agent Swarm](https://github.com/AdityaSreevatsaK/GitHub-Agent-Swarm). The [standalone migration PR](https://github.com/AdityaSreevatsaK/GitHub-Agent-Swarm/pull/1) is merged, with all 83 original exports preserved. Forge and Relay remain available there. Studio [PR #3](https://github.com/AdityaSreevatsaK/GitHub-Activity-Studio/pull/3) and [PR #6](https://github.com/AdityaSreevatsaK/GitHub-Activity-Studio/pull/6) are retained as historical provenance. No profile installation or release is implied.
 
 | Concept | Concept brief | Working directory | Development branch |
 | --- | --- | --- | --- |
 | GitHub Constellation | [Brief](docs/prompts/01-constellation.md) | `concepts/constellation/` | `concept/constellation` |
 | Code Factory | [Brief](docs/prompts/02-code-factory.md) | `concepts/code-factory/` | `concept/code-factory` |
-| Agent Swarm | [Brief](docs/prompts/03-agent-swarm.md) | `concepts/agent-swarm/` | `concept/agent-swarm` |
+| Agent Swarm (historical) | [Brief](docs/prompts/03-agent-swarm.md) | [Canonical standalone repository](https://github.com/AdityaSreevatsaK/GitHub-Agent-Swarm) | Historical: `concept/agent-swarm` |
 | Open Source Metro | [Brief](docs/prompts/04-open-source-metro.md) | `concepts/open-source-metro/` | `concept/open-source-metro` |
 | Developer World | [Brief](docs/prompts/05-developer-world.md) | `concepts/developer-world/` | `concept/developer-world` |
 
@@ -25,4 +27,4 @@ Five original, independently developed GitHub activity visualisations. Explore t
 
 Compare the five candidates for visual identity, immediate clarity, animation quality, accurate representation of real activity, GitHub README rendering, accessibility, output size, maintenance burden and reuse by other GitHub users.
 
-The final design is intentionally undecided. The concept briefs are design targets, not evidence of implementation.
+A final cross-concept profile choice is not claimed. Signal Bloom is the selected flagship within the standalone Agent Swarm project. The concept briefs are historical design targets, not evidence of current implementation.

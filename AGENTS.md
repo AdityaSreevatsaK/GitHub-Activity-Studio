@@ -3,6 +3,12 @@
 ## Mission
 Build five **genuinely different** visualisations of public GitHub activity. Do not clone Platane/snk or create generic GitHub profile cards. All five are prototypes until reviewed.
 
+## Agent Swarm routing
+
+**Historical Agent Swarm exploration:** Signal Bloom was selected on 9 December 2026 and is now maintained in [GitHub Agent Swarm](https://github.com/AdityaSreevatsaK/GitHub-Agent-Swarm). The [standalone migration PR](https://github.com/AdityaSreevatsaK/GitHub-Agent-Swarm/pull/1) is merged, with all 83 original exports preserved. Forge and Relay remain available there. Studio [PR #3](https://github.com/AdityaSreevatsaK/GitHub-Activity-Studio/pull/3) and [PR #6](https://github.com/AdityaSreevatsaK/GitHub-Activity-Studio/pull/6) are retained as historical provenance. No profile installation or release is implied.
+
+Do not develop Agent Swarm on Studio branches. Read the standalone repository's agent guidance for future work. The remaining Studio concept rules below are retained for other explorations.
+
 ## Parallel-session isolation
 1. Read `README.md`, `docs/DATA_CONTRACT.md` and your assigned `docs/prompts/NN-*.md`.
 2. Work only on your assigned `concept/<slug>` branch and mainly in `concepts/<slug>/`. The branch must originate from the common `master` starting point.
